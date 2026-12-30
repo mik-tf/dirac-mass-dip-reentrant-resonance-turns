@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Paired Reentrant Resonance Turns in the 1D Massive Dirac Mass-Dip and Electrostatic Heterojunction"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/dirac-mass-dip-reentrant-resonance-turns"
+license: CC-BY-4.0
+keywords:
+  - dirac operator
+  - poschl-teller potential
+  - supercritical diving
+  - threshold resonance
+  - reentrant bound states
+  - hardy inequality
+  - volterra integral equation
+  - lean 4
+preferred-citation:
+  type: article
+  title: "Paired Reentrant Resonance Turns in the 1D Massive Dirac Mass-Dip and Electrostatic Heterojunction"
+  authors:
+    - family-names: Perreault
+      given-names: Michaël
+      orcid: "https://orcid.org/0009-0003-0017-7658"
+      affiliation: Independent researcher
+  year: 2026
+  url: "https://github.com/mik-tf/dirac-mass-dip-reentrant-resonance-turns"

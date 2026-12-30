@@ -1,0 +1,33 @@
+{
+  "title": "Paired Reentrant Resonance Turns in the 1D Massive Dirac Mass-Dip and Electrostatic Heterojunction",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/dirac-mass-dip-reentrant-resonance-turns",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We analyze threshold resonances at E = +1 and E = -1 of the one-dimensional massive Dirac Hamiltonian H(d, v) = -i sigma_2 d_x + (1 - d sech^2 x) sigma_3 - v sech^2 x I on L^2(R; C^2) for independent mass-dip depth d &gt;= 0 and electrostatic well depth v &gt;= 0. Under t = tanh x and W(t) = (1 - t^2)^{-1}, parity-resolved bounded resonances correspond bijectively to zero ground-state eigenvalues of the singular Dirichlet pencils B(d, v) = -d_t^2 - 2(v + d)W + d^2 - v^2 (E = +1, P = -1) and D(d, v) = -d_t^2 + 2(v - d)W + d^2 - v^2 (E = -1, P = +1, v &gt; d) on H_0^1(-1, 1). Using an exact Hardy-Riccati identity, the trial vector f(t) = 1 - t^2, and a large-d Riccati lower bound, explicit rational witnesses at v = 2/5 and v = 20/7 unconditionally prove that both v_birth(d) and v_dive(d) turn through interior minima away from the soluble line v = d. A half-line Volterra determinant identity confirms local spectral passage into the gap at E = +1 (dkappa/dv &gt; 0) and out of the gap at E = -1 (dkappa/dv &lt; 0). Core algebraic, witness, monotonicity, determinant-slope, and intermediate-value steps are formalized in Lean 4.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0003-0017-7658"
+    }
+  ],
+  "keywords": [
+    "dirac operator",
+    "poschl-teller potential",
+    "supercritical diving",
+    "threshold resonance",
+    "reentrant bound states",
+    "hardy inequality",
+    "volterra integral equation",
+    "lean 4"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}

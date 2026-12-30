@@ -1,0 +1,64 @@
+⚠ [18250/18254] Built DiracMassDip.Core (7.7s)
+warning: DiracMassDip/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18254] Ran DiracMassDip.Core:irArts
+warning: DiracMassDip/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18254] Built DiracMassDip (6.2s)
+Build completed successfully (18254 jobs).
+'DiracMassDip.hardy_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracMassDip.birth_dive_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracMassDip.dive_strict_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracMassDip.dive_subsoluble_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracMassDip.threshold_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracMassDip.reentrant_double_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "2615e56c08acf3bbaea1e9ec038b859c25aec4a83ac8e66b4cc66d2f704838be",
+  "lines": 57,
+  "theorems": [
+    "DiracMassDip.hardy_pair",
+    "DiracMassDip.birth_dive_separation",
+    "DiracMassDip.dive_strict_order",
+    "DiracMassDip.dive_subsoluble_positivity",
+    "DiracMassDip.threshold_orientation",
+    "DiracMassDip.reentrant_double_crossing"
+  ],
+  "modules": [
+    "DiracMassDip"
+  ],
+  "axioms": {
+    "DiracMassDip.hardy_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiracMassDip.birth_dive_separation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiracMassDip.dive_strict_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiracMassDip.dive_subsoluble_positivity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiracMassDip.threshold_orientation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiracMassDip.reentrant_double_crossing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
+2615e56c08acf3bbaea1e9ec038b859c25aec4a83ac8e66b4cc66d2f704838be  Challenge.lean
+leanchecker: exit 0

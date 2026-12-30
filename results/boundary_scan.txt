@@ -1,0 +1,9 @@
+=== Adversarial Boundary-Hypothesis Scan (MT-425) ===
+[PASS] Boundary 1 (v = 0 pure mass dip): sigma_1 H(d,0) sigma_1 = -H(d,0) and lambda_1(B(d,0)) = lambda_1(D(d,0)) > 0
+[PASS] Boundary 2 (0 <= v <= d for D & constant spinors): lambda_1(D(d, v)) > 0, (0,1)^T at v=d E=-1, (1,0)^T at d=v=0 E=+1
+[PASS] Boundary 3 (soluble d=v=1/2): lambda_1(B)=4.34e-05, lambda_2^even(B)=18.6551 > 0
+[PASS] Boundary 4 (large-d Riccati bound): d^2 - v^2 - 5b - b^2 > 0 for d in {8, 16, 32}, v in {2/5, 2}
+[PASS] Boundary 5 (Volterra x=0 nondegeneracy): |w(0)| > 0.1 at birth and |u(0)| > 0.1 at dive
+[PASS] Boundary 6 (turn separates from d=v=1/2): v_birth(1/2)=0.500012 > 2/5 > v_birth(1)=0.349388
+
+ALL BOUNDARY SCANS PASS
