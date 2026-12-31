@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822308.svg)](https://doi.org/10.5281/zenodo.25822308)
 
 Analytic singular-pencil reduction, rational Hardy-Riccati bracketing, half-line Volterra determinant passage, and Lean 4 formalization package for the one-dimensional massive Dirac Hamiltonian $H(d, v) = -i\sigma_2 \partial_x + (1 - d\,\mathrm{sech}^2 x)\sigma_3 - v\,\mathrm{sech}^2 x\,I_2$ on $L^2(\mathbb{R}; \mathbb{C}^2)$ ($d \ge 0$, $v \ge 0$).
 

@@ -2,7 +2,7 @@
 title: "Paired Reentrant Resonance Turns in the 1D Massive Dirac Mass-Dip and Electrostatic Heterojunction"
 author: "Michaël Perreault"
 description: "Singular Dirichlet pencils B(d, v) and D(d, v), exact Hardy-Riccati rational witnesses, and half-line Volterra determinant slopes prove that both the birth threshold v_birth(d) and supercritical diving threshold v_dive(d) turn through interior minima away from v = d for the 1D massive Dirac mass-dip heterojunction, with Lean 4 kernel certificates."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L40, 81Q10, 47E05, 34B24.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822308](https://doi.org/10.5281/zenodo.25822308). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -350,7 +350,7 @@ Two mathematical scope boundaries apply to these results. First, our fixed-$v$ c
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/dirac-mass-dip-reentrant-resonance-turns; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/dirac-mass-dip-reentrant-resonance-turns (DOI: 10.5281/zenodo.25822308).
 
 To reproduce all symbolic, rational, spectral, boundary, and Lean 4 checks from the repository root:
 

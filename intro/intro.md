@@ -2,7 +2,7 @@
 title: "Why Deepening a Smooth Mass Dip First Lowers and Then Raises Threshold Traps in a 1D Pöschl-Teller Dirac Well"
 author: "Michaël Perreault"
 description: "A plain-English companion to the singular Dirichlet pencil proof of paired reentrant resonance turns in the 1D massive Dirac mass-dip and electrostatic heterojunction."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Dirac equation, mass dip, supercritical diving, threshold resonance, reentrant bound states, Lean 4.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822308](https://doi.org/10.5281/zenodo.25822308). Preprint. CC BY 4.0.*
 
 A relativistic fermion moving along a line satisfies the one-dimensional massive Dirac equation $H(d, v)\psi = E\psi$, where $E \in (-1, 1)$ is the spectral gap between the lower Dirac sea $(-\infty, -1]$ and the upper electron continuum $[1, \infty)$ [Tha92]. When a localized heterojunction reduces the effective mass near the origin via $M(x) = 1 - d\,\mathrm{sech}^2 x$ while an attractive electrostatic well $V(x) = -v\,\mathrm{sech}^2 x$ pulls energy levels downward, two critical events govern the threshold behavior: the birth curve $v_{\mathrm{birth}}(d)$, where a $P = -1$ state enters the spectral gap from $E = +1$, and the supercritical diving curve $v_{\mathrm{dive}}(d)$, where a $P = +1$ state exits the gap into the lower continuum at $E = -1$.
 
